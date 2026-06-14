@@ -1,0 +1,13 @@
+# Build outputs (the exe is published as a Release asset, not committed)
+/LightColorPicker.exe
+/dist/
+
+# Generated icon (rebuilt by build.ps1 / generate-icon.ps1)
+/src/app.ico
+
+# Editor / OS noise
+*.user
+*.suo
+.vs/
+Thumbs.db
+desktop.ini
